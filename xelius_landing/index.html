@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Закрытый клуб трейдеров XELIUS — бесплатно</title>
+<meta name="description" content="Ежедневная аналитика, торговые идеи, разборы сделок от команды из 6 профессиональных трейдеров. Стоимость ~119 990 ₽ — для вас 0 ₽.">
+<style>
+/* ═══ LOCAL FONTS ═══ */
+@font-face { font-family: 'Montserrat'; font-weight: 300; font-display: swap;
+  src: url(fonts/montserrat-300-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Montserrat'; font-weight: 300; font-display: swap;
+  src: url(fonts/montserrat-300-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-weight: 400; font-display: swap;
+  src: url(fonts/montserrat-400-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Montserrat'; font-weight: 400; font-display: swap;
+  src: url(fonts/montserrat-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-weight: 600; font-display: swap;
+  src: url(fonts/montserrat-600-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Montserrat'; font-weight: 600; font-display: swap;
+  src: url(fonts/montserrat-600-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-weight: 700; font-display: swap;
+  src: url(fonts/montserrat-700-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Montserrat'; font-weight: 700; font-display: swap;
+  src: url(fonts/montserrat-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-weight: 800; font-display: swap;
+  src: url(fonts/montserrat-800-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Montserrat'; font-weight: 800; font-display: swap;
+  src: url(fonts/montserrat-800-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-weight: 900; font-display: swap;
+  src: url(fonts/montserrat-900-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Montserrat'; font-weight: 900; font-display: swap;
+  src: url(fonts/montserrat-900-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+@font-face { font-family: 'Inter'; font-weight: 300; font-display: swap;
+  src: url(fonts/inter-300-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Inter'; font-weight: 300; font-display: swap;
+  src: url(fonts/inter-300-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Inter'; font-weight: 400; font-display: swap;
+  src: url(fonts/inter-400-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Inter'; font-weight: 400; font-display: swap;
+  src: url(fonts/inter-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Inter'; font-weight: 500; font-display: swap;
+  src: url(fonts/inter-500-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Inter'; font-weight: 500; font-display: swap;
+  src: url(fonts/inter-500-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Inter'; font-weight: 600; font-display: swap;
+  src: url(fonts/inter-600-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Inter'; font-weight: 600; font-display: swap;
+  src: url(fonts/inter-600-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Inter'; font-weight: 700; font-display: swap;
+  src: url(fonts/inter-700-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'Inter'; font-weight: 700; font-display: swap;
+  src: url(fonts/inter-700-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+@font-face { font-family: 'JetBrains Mono'; font-weight: 400; font-display: swap;
+  src: url(fonts/jetbrains-mono-400-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 400; font-display: swap;
+  src: url(fonts/jetbrains-mono-400-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 500; font-display: swap;
+  src: url(fonts/jetbrains-mono-500-cyrillic.woff2) format('woff2'); unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 500; font-display: swap;
+  src: url(fonts/jetbrains-mono-500-latin.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+</style>
+<style>
+/* ═══ DESIGN TOKENS ═══ */
+:root {
+  --bg: #1a1a1e;
+  --bg-alt: #151518;
+  --bg-card: #232328;
+  --bg-card-hover: #2a2a30;
+  --gold: #f0e6c8;
+  --gold-accent: #C9A96E;
+  --gold-dim: rgba(201,169,110,0.15);
+  --gold-border: rgba(201,169,110,0.2);
+  --gold-glow: rgba(201,169,110,0.08);
+  --negative: #7A7A8E;
+  --negative-dim: rgba(122,122,142,0.15);
+  --text: #E0E0E0;
+  --text-dim: #A0A0A0;
+  --text-muted: #666;
+  --success: #4CAF50;
+  --sans: 'Montserrat', sans-serif;
+  --body: 'Inter', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --section-pad: clamp(64px, 8vw, 120px);
+  --content-max: 1140px;
+  --radius: 12px;
+}
+
+/* ═══ RESET ═══ */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--body);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+img { display: block; max-width: 100%; }
+a { color: var(--gold-accent); text-decoration: none; transition: color 0.3s; }
+a:hover { color: var(--gold); }
+
+/* ═══ NOISE OVERLAY ═══ */
+body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: 9999;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg width='300' height='300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+}
+
+/* ═══ LAYOUT ═══ */
+.container {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 40px);
+}
+.section {
+  padding: var(--section-pad) 0;
+  position: relative;
+  overflow: hidden;
+}
+.section-alt { background: var(--bg-alt); }
+.section-divider {
+  width: 50px; height: 1px;
+  background: var(--gold-accent);
+  margin: 20px auto;
+  opacity: 0.4;
+}
+
+/* ═══ TYPOGRAPHY ═══ */
+.section-tag {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold-accent);
+  opacity: 0.6;
+  margin-bottom: 12px;
+}
+.h1 {
+  font-family: var(--sans);
+  font-weight: 900;
+  font-size: clamp(32px, 5vw, 60px);
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+  line-height: 1.08;
+}
+.h2 {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: clamp(24px, 3.5vw, 44px);
+  color: var(--gold);
+  text-transform: uppercase;
+  line-height: 1.12;
+}
+.h3 {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: clamp(18px, 2vw, 24px);
+  color: #fff;
+}
+.body-text { font-size: clamp(15px, 1.1vw, 18px); font-weight: 300; line-height: 1.7; color: var(--text); }
+.dim-text { font-size: 15px; font-weight: 300; color: var(--text-dim); line-height: 1.55; }
+.price-crossed { text-decoration: line-through; color: var(--text-dim); opacity: 0.6; }
+.text-center { text-align: center; }
+
+/* ═══ BUTTONS ═══ */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 16px 40px;
+  font-family: var(--sans); font-weight: 700; font-size: 15px;
+  letter-spacing: 0.5px; text-transform: uppercase;
+  border: none; border-radius: 8px;
+  cursor: pointer; transition: all 0.3s ease;
+  position: relative; overflow: hidden;
+  text-decoration: none;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--gold-accent), #d4b87a);
+  color: #1a1a1e;
+}
+.btn-primary::before {
+  content: '';
+  position: absolute; top: 0; left: -100%; width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+  animation: shimmer 2.2s infinite;
+}
+@keyframes shimmer { 100% { left: 100%; } }
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(201,169,110,0.3); color: #1a1a1e; }
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+}
+.btn-outline:hover { border-color: var(--gold-accent); background: var(--gold-glow); color: var(--gold); }
+
+/* ═══ CARDS ═══ */
+.card {
+  background: rgba(255,255,255,0.03);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.4s ease, border-color 0.4s ease;
+}
+.card::after {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-accent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s ease;
+}
+.card:hover { transform: translateY(-2px); border-color: rgba(201,169,110,0.2); }
+.card:hover::after { transform: scaleX(1); }
+
+.card-gold { border-color: var(--gold-border); }
+.card-gold::after { background: var(--gold-accent); }
+.card-neg { border-color: var(--negative-dim); }
+.card-neg::after { background: var(--negative); }
+
+/* ═══ GRIDS ═══ */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+
+@media (max-width: 1024px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+}
+
+/* ═══ SCROLL ANIMATIONS ═══ */
+.anim {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s cubic-bezier(0.16,1,0.3,1), transform 0.6s cubic-bezier(0.16,1,0.3,1);
+}
+.anim.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ═══ STICKY NAV ═══ */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 0 clamp(20px, 4vw, 40px);
+  transition: background 0.3s, backdrop-filter 0.3s;
+}
+.nav.scrolled {
+  background: rgba(26,26,30,0.92);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.nav-inner {
+  max-width: var(--content-max);
+  margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 64px;
+}
+.nav-logo {
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.nav-links { display: flex; gap: 28px; list-style: none; }
+.nav-links a {
+  font-family: var(--body);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-dim);
+  transition: color 0.3s;
+  text-decoration: none;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-cta {
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 12px;
+  padding: 10px 24px;
+  background: linear-gradient(135deg, var(--gold-accent), #d4b87a);
+  color: #1a1a1e;
+  border-radius: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.nav-cta:hover { box-shadow: 0 4px 20px rgba(201,169,110,0.3); color: #1a1a1e; }
+.nav-burger {
+  display: none;
+  background: none; border: none; cursor: pointer;
+  width: 28px; height: 20px; position: relative;
+}
+.nav-burger span {
+  display: block; width: 100%; height: 2px;
+  background: var(--gold);
+  position: absolute; left: 0;
+  transition: all 0.3s;
+}
+.nav-burger span:nth-child(1) { top: 0; }
+.nav-burger span:nth-child(2) { top: 9px; }
+.nav-burger span:nth-child(3) { top: 18px; }
+.nav-burger.open span:nth-child(1) { transform: rotate(45deg); top: 9px; }
+.nav-burger.open span:nth-child(2) { opacity: 0; }
+.nav-burger.open span:nth-child(3) { transform: rotate(-45deg); top: 9px; }
+
+.mobile-menu {
+  display: none;
+  position: fixed; top: 64px; left: 0; right: 0;
+  background: rgba(26,26,30,0.97);
+  backdrop-filter: blur(20px);
+  padding: 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  z-index: 999;
+}
+.mobile-menu.open { display: block; }
+.mobile-menu a {
+  display: block;
+  padding: 12px 0;
+  font-size: 15px;
+  color: var(--text-dim);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.mobile-menu a:last-child { border: none; }
+
+@media (max-width: 768px) {
+  .nav-links, .nav-cta { display: none; }
+  .nav-burger { display: block; }
+}
+
+/* ═══ HERO ═══ */
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center;
+  padding-top: 80px;
+  position: relative;
+  background:
+    radial-gradient(ellipse 120% 80% at 20% 100%, rgba(40,30,20,0.35) 0%, transparent 60%),
+    radial-gradient(ellipse 80% 60% at 80% 0%, rgba(30,25,20,0.25) 0%, transparent 50%),
+    var(--bg);
+}
+.hero-grid {
+  display: grid; grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px; align-items: center;
+}
+.hero-price {
+  display: flex; align-items: baseline; gap: 16px;
+  margin: 24px 0;
+}
+.hero-price .old {
+  font-family: var(--sans); font-weight: 800;
+  font-size: clamp(28px, 3.5vw, 42px);
+  text-decoration: line-through;
+  color: var(--text-dim); opacity: 0.5;
+}
+.hero-price .new {
+  font-family: var(--sans); font-weight: 900;
+  font-size: clamp(42px, 5vw, 64px);
+  color: var(--gold);
+}
+.hero-actions { display: flex; gap: 16px; margin-top: 8px; flex-wrap: wrap; }
+.hero-stats {
+  display: flex; gap: 32px;
+  margin-top: 32px; padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+.hero-stat-num {
+  font-family: var(--sans); font-weight: 800;
+  font-size: 28px; color: var(--gold);
+  line-height: 1;
+}
+.hero-stat-label {
+  font-size: 13px; color: var(--text-dim);
+  font-weight: 300; margin-top: 4px;
+}
+.hero-visual {
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+}
+.hero-visual-box {
+  width: 100%; aspect-ratio: 4/5;
+  background: rgba(255,255,255,0.015);
+  border: 1px dashed rgba(255,255,255,0.07);
+  border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); font-size: 13px;
+  position: relative; overflow: hidden;
+}
+.hero-visual-box::before {
+  content: '';
+  position: absolute; inset: -50%;
+  background: radial-gradient(circle at 30% 70%, rgba(201,169,110,0.06) 0%, transparent 50%);
+}
+
+/* Particles */
+.particles {
+  position: absolute; inset: 0;
+  overflow: hidden; pointer-events: none; z-index: 0;
+}
+.particle {
+  position: absolute;
+  background: var(--gold);
+  border-radius: 50%;
+  animation: float linear infinite;
+  will-change: transform;
+}
+@keyframes float {
+  0% { transform: translateY(100vh) scale(0); opacity: 0; }
+  10% { opacity: 0.3; }
+  90% { opacity: 0.3; }
+  100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+}
+
+@media (max-width: 768px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-visual { display: none; }
+  .hero-stats { gap: 20px; }
+  .hero-stat-num { font-size: 22px; }
+}
+
+/* ═══ CREATOR ═══ */
+.creator-grid {
+  display: grid; grid-template-columns: 380px 1fr;
+  gap: 48px; align-items: center;
+}
+.creator-photo {
+  width: 100%; aspect-ratio: 3/4;
+  background: rgba(255,255,255,0.015);
+  border: 1px dashed rgba(255,255,255,0.07);
+  border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); font-size: 12px;
+  box-shadow: 0 8px 40px rgba(201,169,110,0.05);
+}
+.creator-metrics {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 12px; margin-top: 24px;
+}
+.metric-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  padding: 16px 18px;
+  transition: transform 0.3s;
+}
+.metric-card:hover { transform: translateY(-2px); }
+.metric-num {
+  font-family: var(--sans); font-weight: 800;
+  font-size: 24px; color: var(--gold);
+}
+.metric-label {
+  font-size: 13px; color: var(--text-dim);
+  font-weight: 300; margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+  .creator-grid { grid-template-columns: 1fr; }
+  .creator-photo { max-width: 280px; margin: 0 auto; }
+}
+
+/* ═══ STEPS ═══ */
+.steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.step-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+.step-card:hover { border-color: var(--gold-border); transform: translateY(-3px); }
+.step-card::after {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--gold-accent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.5s ease;
+}
+.step-card:hover::after { transform: scaleX(1); }
+.step-num {
+  font-family: var(--mono); font-size: 44px; font-weight: 500;
+  color: rgba(201,169,110,0.08);
+  position: absolute; top: 12px; right: 16px;
+}
+.step-icon { font-size: 28px; margin-bottom: 14px; }
+.step-title {
+  font-family: var(--sans); font-weight: 700;
+  font-size: 16px; color: #fff; margin-bottom: 8px;
+}
+.step-desc { font-size: 14px; font-weight: 300; color: var(--text-dim); line-height: 1.55; }
+
+@media (max-width: 1024px) { .steps-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .steps-grid { grid-template-columns: 1fr; } }
+
+/* ═══ FEATURES ═══ */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.feature-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: all 0.4s;
+}
+.feature-card:hover { border-color: var(--gold-border); transform: translateY(-2px); }
+.feature-card.full-width { grid-column: 1 / -1; border-color: var(--gold-border); }
+.feature-card.full-width:hover { box-shadow: 0 4px 24px rgba(201,169,110,0.08); }
+.feature-icon { font-size: 24px; margin-bottom: 12px; }
+.feature-title {
+  font-family: var(--sans); font-weight: 700;
+  font-size: 18px; color: #fff; margin-bottom: 8px;
+}
+.feature-desc { font-size: 15px; font-weight: 300; color: var(--text-dim); line-height: 1.6; }
+
+@media (max-width: 768px) {
+  .features-grid { grid-template-columns: 1fr; }
+  .feature-card.full-width { grid-column: auto; }
+}
+
+/* ═══ CONDITIONS ═══ */
+.conditions-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.condition-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  text-align: center;
+  transition: all 0.4s;
+}
+.condition-card:first-child {
+  border-color: var(--gold-border);
+  background: rgba(201,169,110,0.03);
+}
+.condition-card:hover { transform: translateY(-2px); }
+.condition-icon { font-size: 32px; margin-bottom: 14px; }
+.condition-who {
+  font-family: var(--sans); font-weight: 700;
+  font-size: 14px; color: var(--gold-accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+.condition-text { font-size: 15px; font-weight: 300; color: var(--text-dim); line-height: 1.6; }
+
+@media (max-width: 768px) { .conditions-cards { grid-template-columns: 1fr; } }
+
+/* ═══ PRICING ═══ */
+.pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.pricing-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  text-align: center;
+  transition: all 0.4s;
+  position: relative;
+}
+.pricing-card:hover { transform: translateY(-3px); border-color: var(--gold-border); }
+.pricing-card.popular {
+  border-color: var(--gold-accent);
+  background: rgba(201,169,110,0.04);
+}
+.pricing-badge {
+  position: absolute; top: -12px; left: 50%;
+  transform: translateX(-50%);
+  background: var(--gold-accent);
+  color: #1a1a1e;
+  font-family: var(--mono);
+  font-size: 10px; font-weight: 500;
+  padding: 4px 14px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.pricing-tier {
+  font-family: var(--mono); font-size: 11px;
+  text-transform: uppercase; letter-spacing: 2px;
+  color: var(--text-dim); margin-bottom: 14px;
+}
+.pricing-amount {
+  font-family: var(--sans); font-weight: 900;
+  font-size: clamp(26px, 3vw, 32px);
+  color: var(--gold); margin-bottom: 4px;
+}
+.pricing-period {
+  font-size: 13px; color: var(--text-dim); margin-bottom: 16px;
+}
+.pricing-note {
+  font-size: 12px; color: var(--text-muted);
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,0.04);
+  margin-top: 16px;
+}
+.pricing-features { list-style: none; text-align: left; margin: 16px 0; }
+.pricing-features li {
+  font-size: 14px; font-weight: 300; color: var(--text-dim);
+  padding: 6px 0; padding-left: 20px; position: relative;
+}
+.pricing-features li::before {
+  content: ''; position: absolute; left: 0; top: 12px;
+  width: 8px; height: 8px; border-radius: 2px;
+  background: var(--gold-accent); opacity: 0.6;
+}
+
+@media (max-width: 1024px) { .pricing-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .pricing-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; } }
+
+/* ═══ IMPORTANT ═══ */
+.important-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.important-card {
+  display: flex; gap: 16px; align-items: flex-start;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.04);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: border-color 0.3s;
+}
+.important-card:hover { border-color: var(--gold-border); }
+.important-icon {
+  flex-shrink: 0;
+  width: 42px; height: 42px;
+  background: var(--gold-glow);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+.important-title {
+  font-family: var(--sans); font-weight: 600;
+  font-size: 15px; color: #fff; margin-bottom: 4px;
+}
+.important-desc { font-size: 14px; font-weight: 300; color: var(--text-dim); line-height: 1.5; }
+
+@media (max-width: 768px) { .important-grid { grid-template-columns: 1fr; } }
+
+/* ═══ RULES (contrast pair) ═══ */
+.rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.rules-col {
+  background: rgba(255,255,255,0.03);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+}
+.rules-col.rules-yes { border: 1px solid var(--gold-border); }
+.rules-col.rules-no { border: 1px solid var(--negative-dim); }
+.rules-col-title {
+  font-family: var(--sans); font-weight: 700;
+  font-size: 18px; margin-bottom: 20px;
+}
+.rules-yes .rules-col-title { color: var(--gold); }
+.rules-no .rules-col-title { color: var(--negative); }
+.rules-list { list-style: none; }
+.rules-list li {
+  padding: 10px 0; padding-left: 28px;
+  position: relative;
+  font-size: 15px; font-weight: 300;
+  color: var(--text-dim);
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+.rules-list li:last-child { border: none; }
+.rules-list li::before {
+  position: absolute; left: 0; top: 10px;
+  font-size: 14px;
+}
+.rules-yes .rules-list li::before { content: ''; width: 8px; height: 8px; border-radius: 2px; background: var(--gold-accent); top: 16px; }
+.rules-no .rules-list li::before { content: ''; width: 8px; height: 2px; background: var(--negative); top: 18px; }
+
+@media (max-width: 768px) { .rules-grid { grid-template-columns: 1fr; } }
+
+/* ═══ TEAM ═══ */
+.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.team-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: center;
+  transition: all 0.4s;
+}
+.team-card:hover { transform: translateY(-2px); border-color: var(--gold-border); }
+.team-avatar {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.03);
+  border: 1px dashed rgba(255,255,255,0.1);
+  margin: 0 auto 16px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); font-size: 10px;
+}
+.team-name {
+  font-family: var(--sans); font-weight: 700;
+  font-size: 17px; color: #fff; margin-bottom: 4px;
+}
+.team-role {
+  font-family: var(--mono); font-size: 12px;
+  color: var(--gold-accent); letter-spacing: 0.5px;
+}
+
+@media (max-width: 1024px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .team-grid { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; } }
+
+/* ═══ COMPARISON ═══ */
+.comparison-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.comparison-table th, .comparison-table td {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--text-dim);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.comparison-table th {
+  font-family: var(--sans); font-weight: 700;
+  font-size: 13px; text-transform: uppercase;
+  letter-spacing: 1px;
+  background: rgba(255,255,255,0.03);
+}
+.comparison-table th:first-child { color: var(--text-dim); }
+.comparison-table th:nth-child(2) { color: var(--text-muted); }
+.comparison-table th:nth-child(3) {
+  color: var(--gold);
+  background: rgba(201,169,110,0.05);
+  border-left: 1px solid var(--gold-border);
+}
+.comparison-table td:nth-child(3) {
+  color: var(--text);
+  font-weight: 400;
+  background: rgba(201,169,110,0.02);
+  border-left: 1px solid rgba(201,169,110,0.08);
+}
+.comparison-table tr:last-child td { border-bottom: none; }
+.comparison-table tr:last-child td:first-child { font-weight: 500; color: #fff; }
+
+.comparison-wrap { overflow-x: auto; border-radius: var(--radius); border: 1px solid rgba(255,255,255,0.06); }
+@media (max-width: 768px) {
+  .comparison-table { min-width: 560px; }
+}
+
+/* ═══ CTA ═══ */
+.cta-section {
+  text-align: center;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 100%, rgba(201,169,110,0.06) 0%, transparent 50%),
+    var(--bg);
+  border-top: 1px solid rgba(201,169,110,0.1);
+  border-bottom: 1px solid rgba(201,169,110,0.1);
+}
+.cta-contact {
+  font-family: var(--sans); font-weight: 700;
+  font-size: 22px; color: #fff;
+  margin-top: 12px;
+}
+.cta-note { font-size: 14px; color: var(--text-dim); margin-top: 12px; }
+
+/* ═══ FAQ ═══ */
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item {
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  margin-bottom: 8px;
+  overflow: hidden;
+  transition: border-color 0.3s;
+}
+.faq-item.open { border-color: var(--gold-border); }
+.faq-item.open .faq-q-wrap { border-left: 2px solid var(--gold-accent); }
+.faq-q-wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 24px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.02);
+  border-left: 2px solid transparent;
+  transition: all 0.3s;
+}
+.faq-q-wrap:hover { background: rgba(255,255,255,0.04); }
+.faq-q-text {
+  font-family: var(--body);
+  font-size: 16px; font-weight: 600; color: #fff;
+}
+.faq-toggle {
+  font-family: var(--mono);
+  font-size: 18px; color: var(--gold-accent);
+  transition: transform 0.35s;
+  flex-shrink: 0; margin-left: 16px;
+}
+.faq-item.open .faq-toggle { transform: rotate(45deg); }
+.faq-a-wrap {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.faq-a-text {
+  padding: 0 24px 18px;
+  font-size: 15px; font-weight: 300;
+  color: var(--text-dim); line-height: 1.65;
+}
+
+/* ═══ FOOTER ═══ */
+.footer {
+  padding: 48px 0 32px;
+  border-top: 1px solid rgba(201,169,110,0.1);
+  background: var(--bg-alt);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 32px;
+}
+.footer-logo {
+  font-family: var(--sans); font-weight: 800;
+  font-size: 20px; color: var(--gold);
+  text-transform: uppercase; letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+.footer-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+.footer-title {
+  font-family: var(--sans); font-weight: 600;
+  font-size: 13px; color: var(--text-dim);
+  text-transform: uppercase; letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a { font-size: 14px; color: var(--text-muted); }
+.footer-links a:hover { color: var(--gold); }
+.footer-legal {
+  font-size: 12px; color: var(--text-muted);
+  line-height: 1.7;
+}
+.footer-bottom {
+  margin-top: 32px; padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,0.04);
+  text-align: center;
+  font-size: 12px; color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">XELIUS</div>
+    <ul class="nav-links">
+      <li><a href="#creator">О Денисе</a></li>
+      <li><a href="#features">Что внутри</a></li>
+      <li><a href="#pricing">Тарифы</a></li>
+      <li><a href="#team">Команда</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a href="#cta" class="nav-cta">Оставить заявку</a>
+    <button class="nav-burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#creator">О Денисе</a>
+  <a href="#features">Что внутри</a>
+  <a href="#pricing">Тарифы</a>
+  <a href="#team">Команда</a>
+  <a href="#faq">FAQ</a>
+  <a href="#cta">Оставить заявку</a>
+</div>
+
+<!-- ═══ 1. HERO ═══ -->
+<section class="hero section" id="hero">
+  <div class="particles" id="particles"></div>
+  <div class="container" style="position:relative;z-index:2;">
+    <div class="hero-grid">
+      <div>
+        <div class="section-tag anim">Закрытый клуб трейдеров</div>
+        <h1 class="h1 anim" style="margin-top:8px;">Клуб трейдеров<br>XELIUS — бесплатно</h1>
+        <p class="body-text anim" style="margin-top:16px;max-width:480px;">
+          Ежедневная аналитика, торговые идеи, разборы сделок от команды из&nbsp;6&nbsp;профессиональных трейдеров. Стоимость участия ~119&nbsp;990&nbsp;руб.
+        </p>
+        <div class="hero-price anim">
+          <span class="old">~119 990 ₽</span>
+          <span class="new">0 ₽</span>
+        </div>
+        <div class="hero-actions anim">
+          <a href="#cta" class="btn btn-primary">Оставить заявку</a>
+          <a href="#features" class="btn btn-outline">Подробнее</a>
+        </div>
+        <div class="hero-stats anim">
+          <div>
+            <div class="hero-stat-num" data-count="19">0</div>
+            <div class="hero-stat-label">лет опыта</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-count="6">0</div>
+            <div class="hero-stat-label">трейдеров</div>
+          </div>
+          <div>
+            <div class="hero-stat-num" data-count="300">0</div>
+            <div class="hero-stat-label">мест</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual anim">
+        <div class="hero-visual-box" style="border:none;background:none;">
+          <img src="visuals/hero_team.png" alt="Команда XELIUS" style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:16px;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 2. CREATOR ═══ -->
+<section class="section section-alt" id="creator">
+  <div class="container">
+    <div class="creator-grid">
+      <div class="creator-photo anim" style="border:none;background:none;overflow:hidden;">
+        <img src="visuals/denis_portrait.jpg" alt="Денис Стукалин" style="width:100%;height:100%;object-fit:cover;border-radius:14px;">
+      </div>
+      <div>
+        <div class="section-tag anim">Основатель</div>
+        <h2 class="h2 anim">Денис Стукалин</h2>
+        <p class="dim-text anim" style="margin-top:4px;">Трейдер-практик. Со-основатель XELIUS</p>
+        <div class="section-divider anim"></div>
+        <p class="body-text anim" style="max-width:480px;">
+          Пережил 5&nbsp;финансовых кризисов. Средняя доходность 221% за&nbsp;5&nbsp;лет. 12&nbsp;лет подряд в&nbsp;плюс — ни&nbsp;одного убыточного года. Все брокерские отчёты открыты.
+        </p>
+        <div class="creator-metrics anim">
+          <div class="metric-card">
+            <div class="metric-num">19 лет</div>
+            <div class="metric-label">в трейдинге</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-num">12 лет</div>
+            <div class="metric-label">подряд в плюс</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-num">2-е место</div>
+            <div class="metric-label">ЛЧИ из 27 500</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-num">10 000+</div>
+            <div class="metric-label">учеников за 14 лет</div>
+          </div>
+        </div>
+        <a href="https://xelius.pro" target="_blank" class="dim-text anim" style="display:inline-block;margin-top:16px;color:var(--gold-accent);">Проверить на xelius.pro &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 3. HOW IT WORKS ═══ -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Как это работает</div>
+      <h2 class="h2 anim">Один день в клубе</h2>
+      <div class="section-divider anim"></div>
+    </div>
+    <div class="steps-grid" style="margin-top:40px;">
+      <div class="step-card anim">
+        <div class="step-num">01</div>
+        <div class="step-icon">&#9728;</div>
+        <div class="step-title">Утро: Премаркет</div>
+        <div class="step-desc">Команда разбирает рынок: что произошло за&nbsp;ночь, куда смотреть, какие новости, какая волатильность.</div>
+      </div>
+      <div class="step-card anim">
+        <div class="step-num">02</div>
+        <div class="step-icon">&#128200;</div>
+        <div class="step-title">День: Торговые идеи</div>
+        <div class="step-desc">50+ идей в&nbsp;месяц: металлы, валюта, крипта, MOEX, акции США. Конкретный инструмент, уровень, обоснование.</div>
+      </div>
+      <div class="step-card anim">
+        <div class="step-num">03</div>
+        <div class="step-icon">&#127909;</div>
+        <div class="step-title">Вечер: Эфиры</div>
+        <div class="step-desc">3&nbsp;эфира в&nbsp;неделю: совместная торговля, разборы показательных сделок, ответы на&nbsp;вопросы.</div>
+      </div>
+      <div class="step-card anim">
+        <div class="step-num">04</div>
+        <div class="step-icon">&#128172;</div>
+        <div class="step-title">Всегда: Поддержка</div>
+        <div class="step-desc">Чат с&nbsp;командой. Задали вопрос — получили ответ. Не&nbsp;остаётесь один на один с&nbsp;рынком.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 4. FEATURES ═══ -->
+<section class="section section-alt" id="features">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Что внутри</div>
+      <h2 class="h2 anim">Вся команда XELIUS<br>торгует с вами</h2>
+      <div class="section-divider anim"></div>
+    </div>
+    <div class="features-grid" style="margin-top:40px;">
+      <div class="feature-card full-width card-gold anim">
+        <div class="feature-icon">&#128161;</div>
+        <div class="feature-title">Торговые идеи и&nbsp;аналитика</div>
+        <div class="feature-desc">Ежедневная аналитика, подбор монет из&nbsp;40&nbsp;000, акции, фьючерсы. Конкретный инструмент — идея по&nbsp;нему — точка входа — обоснование. Решение принимаете сами.</div>
+      </div>
+      <div class="feature-card anim">
+        <div class="feature-icon">&#128269;</div>
+        <div class="feature-title">Разборы сделок</div>
+        <div class="feature-desc">Еженедельные разборы по&nbsp;2-3&nbsp;часа. Трейдер из&nbsp;команды разбирает на&nbsp;экране — рисует, объясняет, показывает ошибку.</div>
+      </div>
+      <div class="feature-card anim">
+        <div class="feature-icon">&#128218;</div>
+        <div class="feature-title">База знаний</div>
+        <div class="feature-desc">200+&nbsp;часов видеоуроков. Экспресс-курсы: от&nbsp;нуля до&nbsp;первой сделки, криптовалюты, опционы, инвестиции.</div>
+      </div>
+      <div class="feature-card anim">
+        <div class="feature-icon">&#127897;</div>
+        <div class="feature-title">Эфиры 3 раза в неделю</div>
+        <div class="feature-desc">Прямые трансляции с&nbsp;командой. В&nbsp;реальном времени. Задаёте вопросы — получаете ответы. Не&nbsp;успели — смотрите запись.</div>
+      </div>
+      <div class="feature-card anim">
+        <div class="feature-icon">&#129309;</div>
+        <div class="feature-title">Сообщество</div>
+        <div class="feature-desc">Закрытое комьюнити сильных трейдеров. Без спама, без случайных людей. Среда, которая держит в&nbsp;фокусе.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 5. CONDITIONS ═══ -->
+<section class="section" id="conditions">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Условия</div>
+      <h2 class="h2 anim">Почему бесплатно</h2>
+      <div class="section-divider anim"></div>
+      <p class="body-text anim" style="max-width:600px;margin:0 auto;">
+        XELIUS — официальный партнёр международного брокера Альфа-банка. Вы открываете счёт и&nbsp;пополняете его — это ваши деньги, на&nbsp;них вы торгуете. В&nbsp;обмен — полный доступ в&nbsp;клуб.
+      </p>
+    </div>
+    <div class="conditions-cards anim" style="margin-top:40px;">
+      <div class="condition-card">
+        <div class="condition-icon">&#128176;</div>
+        <div class="condition-who">Вам</div>
+        <div class="condition-text">Клуб стоимостью ~120&nbsp;000&nbsp;руб — бесплатно. Доступ к&nbsp;международным рынкам через лицензированного брокера. 50% депозита можно вывести в&nbsp;любой момент.</div>
+      </div>
+      <div class="condition-card">
+        <div class="condition-icon">&#127970;</div>
+        <div class="condition-who">Альфа-банку</div>
+        <div class="condition-text">Активные трейдеры на&nbsp;платформе. Сообщество людей, которые реально торгуют.</div>
+      </div>
+      <div class="condition-card">
+        <div class="condition-icon">&#9889;</div>
+        <div class="condition-who">XELIUS</div>
+        <div class="condition-text">Активные участники клуба, которые торгуют у&nbsp;брокера с&nbsp;лицензией ЦБ. Все выигрывают.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 6. PRICING ═══ -->
+<section class="section section-alt" id="pricing">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Тарифы</div>
+      <h2 class="h2 anim">Выберите свой уровень</h2>
+      <div class="section-divider anim"></div>
+      <p class="dim-text anim">Депозит — это ваши деньги на&nbsp;вашем брокерском счёте. Вы на&nbsp;них торгуете.</p>
+    </div>
+    <div class="pricing-grid anim" style="margin-top:40px;">
+      <!-- Tier 1 -->
+      <div class="pricing-card">
+        <div class="pricing-tier">Старт</div>
+        <div class="pricing-amount">69 900 ₽</div>
+        <div class="pricing-period">3 месяца</div>
+        <ul class="pricing-features">
+          <li>Торговые идеи</li>
+          <li>Премаркет</li>
+          <li>Эфиры</li>
+          <li>База знаний</li>
+          <li>Чат с командой</li>
+        </ul>
+        <a href="#cta" class="btn btn-outline" style="width:100%;padding:12px;">Оставить заявку</a>
+        <div class="pricing-note">Ваши деньги — на вашем счёте</div>
+      </div>
+      <!-- Tier 2 -->
+      <div class="pricing-card popular">
+        <div class="pricing-badge">Популярный</div>
+        <div class="pricing-tier">Оптимальный</div>
+        <div class="pricing-amount">119 900 ₽</div>
+        <div class="pricing-period">6 месяцев</div>
+        <ul class="pricing-features">
+          <li>Торговые идеи</li>
+          <li>Премаркет</li>
+          <li>Эфиры</li>
+          <li>База знаний</li>
+          <li>Чат с командой</li>
+        </ul>
+        <a href="#cta" class="btn btn-primary" style="width:100%;padding:12px;">Оставить заявку</a>
+        <div class="pricing-note">Ваши деньги — на вашем счёте</div>
+      </div>
+      <!-- Tier 3 -->
+      <div class="pricing-card">
+        <div class="pricing-tier">Продвинутый</div>
+        <div class="pricing-amount">219 900 ₽</div>
+        <div class="pricing-period">6 месяцев</div>
+        <ul class="pricing-features">
+          <li>Всё из «Оптимальный»</li>
+          <li>Разборы ваших сделок</li>
+          <li>Расширенная аналитика</li>
+        </ul>
+        <a href="#cta" class="btn btn-outline" style="width:100%;padding:12px;">Оставить заявку</a>
+        <div class="pricing-note">Ваши деньги — на вашем счёте</div>
+      </div>
+      <!-- Tier 4 -->
+      <div class="pricing-card">
+        <div class="pricing-tier">Максимум</div>
+        <div class="pricing-amount">349 900 ₽</div>
+        <div class="pricing-period">12 месяцев</div>
+        <ul class="pricing-features">
+          <li>Всё из «Продвинутый»</li>
+          <li>12 месяцев доступа</li>
+          <li>Приоритетная поддержка</li>
+        </ul>
+        <a href="#cta" class="btn btn-outline" style="width:100%;padding:12px;">Оставить заявку</a>
+        <div class="pricing-note">Ваши деньги — на вашем счёте</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 7. IMPORTANT ═══ -->
+<section class="section" id="important">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Важно знать</div>
+      <h2 class="h2 anim">Ответы на главные вопросы</h2>
+      <div class="section-divider anim"></div>
+    </div>
+    <div class="important-grid" style="margin-top:40px;">
+      <div class="important-card anim">
+        <div class="important-icon">&#128176;</div>
+        <div>
+          <div class="important-title">Деньги — ваши</div>
+          <div class="important-desc">Депозит лежит на&nbsp;вашем брокерском счёте. Вы торгуете на&nbsp;них. 50% можно вывести в&nbsp;любой момент.</div>
+        </div>
+      </div>
+      <div class="important-card anim">
+        <div class="important-icon">&#128274;</div>
+        <div>
+          <div class="important-title">Лицензированный брокер</div>
+          <div class="important-desc">Международный брокер Альфа-банка с&nbsp;лицензией профессионального участника рынка ценных бумаг. Банк России.</div>
+        </div>
+      </div>
+      <div class="important-card anim">
+        <div class="important-icon">&#127891;</div>
+        <div>
+          <div class="important-title">Подходит новичкам</div>
+          <div class="important-desc">200+ часов видеоуроков, экспресс-курсы. Клим начал с&nbsp;нуля — за&nbsp;месяц вышел на&nbsp;+18,5%.</div>
+        </div>
+      </div>
+      <div class="important-card anim">
+        <div class="important-icon">&#9200;</div>
+        <div>
+          <div class="important-title">Совмещается с работой</div>
+          <div class="important-desc">30&nbsp;минут утром на&nbsp;премаркет. Торговые идеи приходят готовые. Не&nbsp;нужно сидеть у&nbsp;экрана целый день.</div>
+        </div>
+      </div>
+      <div class="important-card anim">
+        <div class="important-icon">&#128161;</div>
+        <div>
+          <div class="important-title">Торговые идеи, не «сигналы»</div>
+          <div class="important-desc">Даём пищу для размышлений: обратите внимание на&nbsp;этот актив, на&nbsp;эти уровни. Решение принимаете сами.</div>
+        </div>
+      </div>
+      <div class="important-card anim">
+        <div class="important-icon">&#128101;</div>
+        <div>
+          <div class="important-title">Ограничение мест</div>
+          <div class="important-desc">300&nbsp;мест — физический предел команды. 6&nbsp;трейдеров, эфиры, разборы. Больше — качество упадёт.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 8. RULES ═══ -->
+<section class="section section-alt" id="rules">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Правила клуба</div>
+      <h2 class="h2 anim">Не для всех</h2>
+      <div class="section-divider anim"></div>
+    </div>
+    <div class="rules-grid anim" style="margin-top:40px;max-width:800px;margin-left:auto;margin-right:auto;">
+      <div class="rules-col rules-yes">
+        <div class="rules-col-title">Ждём тех, кто</div>
+        <ul class="rules-list">
+          <li>Готов прилагать усилия для результата</li>
+          <li>Может выделять время на&nbsp;обучение</li>
+          <li>Стремится к&nbsp;стабильному, не&nbsp;быстрому результату</li>
+          <li>Готов следовать системе и&nbsp;дисциплине</li>
+        </ul>
+      </div>
+      <div class="rules-col rules-no">
+        <div class="rules-col-title">Не подходит</div>
+        <ul class="rules-list">
+          <li>Ищет лёгкие деньги и&nbsp;«волшебные кнопки»</li>
+          <li>Торгует на&nbsp;заёмные средства</li>
+          <li>Хочет только скопировать сделки, не&nbsp;учиться</li>
+          <li>Ждёт гарантии прибыли</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 9. TEAM ═══ -->
+<section class="section" id="team">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Команда</div>
+      <h2 class="h2 anim">6 профессиональных трейдеров</h2>
+      <div class="section-divider anim"></div>
+      <p class="dim-text anim">Суммарно команда тратит ~100&nbsp;часов в&nbsp;день на&nbsp;аналитику</p>
+    </div>
+    <div class="team-grid" style="margin-top:40px;">
+      <div class="team-card anim">
+        <div class="team-avatar" style="border:none;overflow:hidden;"><img src="visuals/team_denis.jpg" alt="Денис Стукалин" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="team-name">Денис Стукалин</div>
+        <div class="team-role">Со-основатель · 19 лет</div>
+      </div>
+      <div class="team-card anim">
+        <div class="team-avatar" style="border:none;overflow:hidden;"><img src="visuals/team_aleksei_shef_new.jpg" alt="Алексей Шеф" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="team-name">Алексей «Шеф»</div>
+        <div class="team-role">Срочный рынок · Опционы</div>
+      </div>
+      <div class="team-card anim">
+        <div class="team-avatar" style="border:none;overflow:hidden;"><img src="visuals/team_kovyazin_new.jpg" alt="Александр Ковязин" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="team-name">Александр Ковязин</div>
+        <div class="team-role">Крипто · Внутридневная</div>
+      </div>
+      <div class="team-card anim">
+        <div class="team-avatar" style="border:none;overflow:hidden;"><img src="visuals/team_golovach_new.jpg" alt="Андрей Головач" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="team-name">Андрей Головач</div>
+        <div class="team-role">Срочный · Фондовый MOEX</div>
+      </div>
+      <div class="team-card anim">
+        <div class="team-avatar" style="border:none;overflow:hidden;"><img src="visuals/team_mishchenko_new.jpg" alt="Виталий Мищенко" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="team-name">Виталий Мищенко</div>
+        <div class="team-role">Криптовалютный трейдинг</div>
+      </div>
+      <div class="team-card anim">
+        <div class="team-avatar" style="border:none;overflow:hidden;"><img src="visuals/team_sablin.jpg" alt="Михаил Саблин" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="team-name">Михаил Саблин</div>
+        <div class="team-role">Междудневная · Крипто</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 10. COMPARISON ═══ -->
+<section class="section section-alt" id="comparison">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Сравнение</div>
+      <h2 class="h2 anim">С командой vs в одиночку</h2>
+      <div class="section-divider anim"></div>
+    </div>
+    <div class="comparison-wrap anim" style="margin-top:40px;">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Параметр</th>
+            <th>Без клуба</th>
+            <th>С XELIUS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Анализ рынка</td>
+            <td>Сам, по 3-4 часа</td>
+            <td>Готовый премаркет каждое утро</td>
+          </tr>
+          <tr>
+            <td>Торговые идеи</td>
+            <td>Ищете по YouTube и Telegram</td>
+            <td>50+ идей в месяц от команды</td>
+          </tr>
+          <tr>
+            <td>Ошибки</td>
+            <td>Накапливаются, некому показать</td>
+            <td>Разборы каждую неделю</td>
+          </tr>
+          <tr>
+            <td>Обучение</td>
+            <td>Курс посмотрели — остались одни</td>
+            <td>200+ часов + живые эфиры</td>
+          </tr>
+          <tr>
+            <td>Поддержка</td>
+            <td>Один против рынка</td>
+            <td>Команда в чате, ответы на вопросы</td>
+          </tr>
+          <tr>
+            <td>Отбор активов</td>
+            <td>40 000 крипт — не охватить</td>
+            <td>Команда отбирает каждый день</td>
+          </tr>
+          <tr>
+            <td>Результат за 5 лет</td>
+            <td>Индекс МосБиржи: -30%</td>
+            <td>Система Дениса: +221%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 11. CTA ═══ -->
+<section class="section cta-section" id="cta">
+  <div class="container text-center">
+    <div class="section-tag anim">Готовы?</div>
+    <h2 class="h2 anim" style="max-width:700px;margin:0 auto;">Перестаньте торговать<br>в одиночку</h2>
+    <div class="section-divider anim"></div>
+    <p class="body-text anim" style="max-width:560px;margin:0 auto;">
+      300&nbsp;мест. Партнёрство XELIUS и&nbsp;Альфа-банка. Клуб стоимостью ~119&nbsp;990&nbsp;руб — для вас 0&nbsp;руб.
+    </p>
+    <div class="anim" style="margin-top:24px;">
+      <a href="https://t.me/Anastasia_XELIUS" target="_blank" class="btn btn-primary" style="font-size:16px;padding:18px 48px;">Написать Анастасии</a>
+    </div>
+    <div class="cta-contact anim">@Anastasia_XELIUS</div>
+    <div class="cta-note anim">Анастасия ответит на&nbsp;вопросы и&nbsp;поможет оформить доступ</div>
+  </div>
+</section>
+
+<!-- ═══ 12. FAQ ═══ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="text-center">
+      <div class="section-tag anim">Вопросы</div>
+      <h2 class="h2 anim">Ответы</h2>
+      <div class="section-divider anim"></div>
+    </div>
+    <div class="faq-list" style="margin-top:40px;">
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">В чём подвох?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">Подвоха нет. Ваши деньги на&nbsp;вашем счёте у&nbsp;лицензированного брокера. Клуб бесплатно. XELIUS зарабатывает на&nbsp;партнёрстве с&nbsp;Альфа-банком — все выигрывают.</div>
+        </div>
+      </div>
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">Я новичок — мне подойдёт?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">В клубе 200+&nbsp;часов видеоуроков, экспресс-курсы. Клим начинал с&nbsp;нуля — ни&nbsp;разу не&nbsp;открывал терминал. За&nbsp;месяц вышел на&nbsp;+18,5%.</div>
+        </div>
+      </div>
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">У меня нет времени</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">30&nbsp;минут утром на&nbsp;премаркет. Торговые идеи приходят готовые. Не&nbsp;успели на&nbsp;эфир — смотрите запись. Один участник: «Делаю перерывы, переключаюсь на&nbsp;работу. Получается интервальное занятие.»</div>
+        </div>
+      </div>
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">Какой минимальный депозит?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">От 69&nbsp;900&nbsp;руб. Эти деньги на&nbsp;вашем счёте — вы на&nbsp;них торгуете. 50% можно вывести в&nbsp;любой момент.</div>
+        </div>
+      </div>
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">Могу ли я вывести деньги?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">Да, до 50% депозита можно вывести в&nbsp;любой момент. Остальное — ваш торговый капитал.</div>
+        </div>
+      </div>
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">Это «сигналы»?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">Нет. Торговые идеи: обратите внимание на&nbsp;этот актив, на&nbsp;эти уровни. Решение принимаете сами. Это пища для размышлений, а&nbsp;не&nbsp;команды «купи/продай».</div>
+        </div>
+      </div>
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">Какие комиссии?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">Комиссия в&nbsp;спреде при открытии сделки. Пример: EUR/USD, 0.01 лота — ~11&nbsp;₽. Брокер является налоговым агентом и&nbsp;платит налоги за&nbsp;клиентов.</div>
+        </div>
+      </div>
+
+      <div class="faq-item anim">
+        <div class="faq-q-wrap">
+          <div class="faq-q-text">Если я потеряю деньги?</div>
+          <div class="faq-toggle">+</div>
+        </div>
+        <div class="faq-a-wrap">
+          <div class="faq-a-text">Риски есть всегда. Разница: вы торгуете не&nbsp;в&nbsp;одиночку. Команда, система, 19&nbsp;лет опыта. Стопы у&nbsp;брокера работают 24/7. Депозит на&nbsp;вашем счёте — вы им управляете.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 13. FOOTER ═══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">XELIUS</div>
+        <div class="footer-desc">Закрытый клуб трейдеров. Система, команда, обратная связь. С&nbsp;2009&nbsp;года.</div>
+      </div>
+      <div>
+        <div class="footer-title">Навигация</div>
+        <ul class="footer-links">
+          <li><a href="#creator">О Денисе</a></li>
+          <li><a href="#features">Что внутри</a></li>
+          <li><a href="#pricing">Тарифы</a></li>
+          <li><a href="#team">Команда</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Контакты</div>
+        <ul class="footer-links">
+          <li><a href="https://t.me/Anastasia_XELIUS" target="_blank">Telegram</a></li>
+          <li><a href="https://xelius.pro" target="_blank">xelius.pro</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Юридическая информация</div>
+        <div class="footer-legal">
+          XELIUS — не&nbsp;финансовый консультант. Торговля на&nbsp;финансовых рынках связана с&nbsp;риском потери капитала. Прошлые результаты не&nbsp;гарантируют будущих. Все решения принимаются трейдером самостоятельно.
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2009&ndash;2026 XELIUS. Все права защищены.
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ JAVASCRIPT ═══ -->
+<script>
+// ── Sticky Nav ──
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// ── Mobile Menu ──
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+burger.addEventListener('click', () => {
+  burger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+mobileMenu.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    burger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  });
+});
+
+// ── Scroll Animations ──
+const animEls = document.querySelectorAll('.anim');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      const el = entry.target;
+      const siblings = el.parentElement.querySelectorAll('.anim');
+      let idx = 0;
+      siblings.forEach((s, j) => { if (s === el) idx = j; });
+      el.style.transitionDelay = (idx * 0.08) + 's';
+      el.classList.add('visible');
+      observer.unobserve(el);
+    }
+  });
+}, { threshold: 0.15 });
+animEls.forEach(el => observer.observe(el));
+
+// ── Counter Animation ──
+const counters = document.querySelectorAll('[data-count]');
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const el = entry.target;
+      const target = parseInt(el.dataset.count);
+      const duration = 1200;
+      const start = performance.now();
+      const step = (now) => {
+        const progress = Math.min((now - start) / duration, 1);
+        const ease = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.round(target * ease);
+        if (progress < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+      counterObserver.unobserve(el);
+    }
+  });
+}, { threshold: 0.5 });
+counters.forEach(el => counterObserver.observe(el));
+
+// ── FAQ Accordion ──
+document.querySelectorAll('.faq-q-wrap').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const answer = item.querySelector('.faq-a-wrap');
+    const isOpen = item.classList.contains('open');
+
+    // Close all
+    document.querySelectorAll('.faq-item.open').forEach(openItem => {
+      openItem.classList.remove('open');
+      openItem.querySelector('.faq-a-wrap').style.maxHeight = null;
+    });
+
+    // Open clicked if was closed
+    if (!isOpen) {
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  });
+});
+
+// ── Particles ──
+const particlesContainer = document.getElementById('particles');
+if (particlesContainer) {
+  for (let i = 0; i < 20; i++) {
+    const p = document.createElement('div');
+    p.className = 'particle';
+    const size = Math.random() * 2.5 + 1;
+    p.style.width = size + 'px';
+    p.style.height = size + 'px';
+    p.style.left = Math.random() * 100 + '%';
+    p.style.animationDuration = (Math.random() * 8 + 6) + 's';
+    p.style.animationDelay = (Math.random() * 8) + 's';
+    particlesContainer.appendChild(p);
+  }
+}
+
+// ── Smooth scroll for nav links ──
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+
+</body>
+</html>
